@@ -4,6 +4,11 @@ All notable changes to this package are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/) and the
 [Keep a Changelog](https://keepachangelog.com/) format.
 
+## [0.4.1] — 2026-11-26
+
+### Changed
+- Updated Vite from 8.3.8 to 8.4.0 and refreshed its demo config for dependency maintenance.
+
 ## [0.4.0] — 2026-11-17
 
 ### Added
