@@ -176,7 +176,7 @@ with `isolation: isolate` to keep builder layers separate from host layers.
 ```bash
 git clone <repo-url>
 cd workflow-builder
-npm install
+npm ci --include=dev
 npm run dev
 ```
 
