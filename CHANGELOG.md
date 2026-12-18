@@ -4,6 +4,11 @@ All notable changes to this package are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/) and the
 [Keep a Changelog](https://keepachangelog.com/) format.
 
+## [0.4.3] — 2026-12-18
+
+### Fixed
+- Synchronize the dependency lockfile for reproducible builds.
+
 ## [0.4.2] — 2026-12-18
 
 ### Changed
